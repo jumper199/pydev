@@ -1,0 +1,30 @@
+[
+  {"name": "Onet", "url": "https://www.onet.pl/", "bias": "liberal"},
+  {"name": "Gazeta Wyborcza", "url": "https://wyborcza.pl/", "bias": "liberal"},
+  {"name": "TVN24", "url": "https://tvn24.pl/", "bias": "liberal"},
+  {"name": "OKO.press", "url": "https://oko.press/", "bias": "liberal"},
+  {"name": "Wirtualna Polska", "url": "https://www.wp.pl/", "bias": "center"},
+  {"name": "Rzeczpospolita", "url": "https://www.rp.pl/", "bias": "center"},
+  {"name": "Do Rzeczy", "url": "https://dorzeczy.pl/", "bias": "conservative"},
+  {"name": "wPolityce", "url": "https://wpolityce.pl/", "bias": "conservative"},
+  {"name": "Super Express", "url": "https://www.se.pl/", "bias": "tabloid"},
+  {"name": "Fakt", "url": "https://www.fakt.pl/", "bias": "tabloid"},
+  {"name": "PAP", "url": "https://www.pap.pl/", "bias": "neutral"},
+  {"name": "Polsat News", "url": "https://www.polsatnews.pl/", "bias": "center"},
+  {"name": "Radio Zet", "url": "https://www.radiozet.pl/", "bias": "center"},
+  {"name": "RMF24", "url": "https://www.rmf24.pl/", "bias": "center"},
+  {"name": "TVP Info", "url": "https://www.tvp.info/", "bias": "conservative"},
+  {"name": "Gazeta.pl", "url": "https://www.gazeta.pl/", "bias": "liberal"},
+  {"name": "Newsweek Polska", "url": "https://www.newsweek.pl/", "bias": "liberal"},
+  {"name": "Wprost", "url": "https://www.wprost.pl/", "bias": "center"},
+  {"name": "Dziennik.pl", "url": "https://www.dziennik.pl/", "bias": "center"},
+  {"name": "Business Insider Polska", "url": "https://businessinsider.com.pl/", "bias": "center"},
+  {"name": "Polskie Radio", "url": "https://www.polskieradio.pl/", "bias": "conservative"},
+  {"name": "Tygodnik Powszechny", "url": "https://www.tygodnikpowszechny.pl/", "bias": "center"},
+  {"name": "Gość Niedzielny", "url": "https://www.gosc.pl/", "bias": "conservative"},
+  {"name": "TV Republika", "url": "https://tvrepublika.pl/", "bias": "conservative"},
+  {"name": "TV Trwam", "url": "https://www.tv-trwam.pl/", "bias": "conservative"},
+  {"name": "Deon.pl", "url": "https://deon.pl/", "bias": "center"}
+]
+
+
